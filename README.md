@@ -1,0 +1,1 @@
+Airline Management System is a Java console application that handles essential airline operations including flight management, passenger records, ticket booking, and cancellations. The system also generates a PDF ticket upon successful booking, providing a real-world simulation of airline ticketing workflows.
